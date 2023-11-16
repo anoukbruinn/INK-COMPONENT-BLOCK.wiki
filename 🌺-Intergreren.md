@@ -1,1 +1,1 @@
-vs
+Ik heb mijn component live gezet met behulp van netlify. 

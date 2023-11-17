@@ -12,5 +12,8 @@ Op deze chart heb ik alle content van de footer elke keer een andere plek gegeve
 
 ### Breakdownschets
 
+Hieronder is de breakdownschets te vinden van de html van mijn component
+
 <img width="761" alt="Scherm­afbeelding 2023-11-17 om 10 50 39" src="https://github.com/anoukbruinn/INK-COMPONENT-BLOCK/assets/112856687/5b0c323a-a108-47e8-9e0a-daccdf49f4c2">
 
+Hieronder is in een breakdownschets te zien wat de css is. 

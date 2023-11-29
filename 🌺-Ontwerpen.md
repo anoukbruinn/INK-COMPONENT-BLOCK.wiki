@@ -8,7 +8,14 @@ Op deze chart heb ik alle content van de footer elke keer een andere plek gegeve
 
 <img width="561" alt="Scherm­afbeelding 2023-11-16 om 21 16 45" src="https://github.com/anoukbruinn/INK-COMPONENT-BLOCK/assets/112856687/e3cf28c6-0226-442c-a422-848490da7aa3">
 
-### Nieuwe design 
+
+### Nieuwe Morphological chart 
+
+Aan de hand van mijn feedback bij mijn checkpoint heb ik een nieuwe morphological chart gemaakt. 
+
+ 
+<img width="616" alt="Scherm­afbeelding 2023-11-29 om 15 25 38" src="https://github.com/anoukbruinn/INK-COMPONENT-BLOCK/assets/112856687/470565f0-6d91-44f3-aa7a-897a554212ee">
+
 
 ### Breakdownschets
 

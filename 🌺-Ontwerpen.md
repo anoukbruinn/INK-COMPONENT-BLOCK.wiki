@@ -19,8 +19,6 @@ Aan de hand van mijn feedback bij mijn checkpoint heb ik een nieuwe morphologica
 
 ### Breakdownschets
 
-Hieronder is de breakdownschets te vinden van de html van mijn component
+ 
+<img width="1054" alt="Scherm­afbeelding 2023-11-30 om 15 10 13" src="https://github.com/anoukbruinn/INK-COMPONENT-BLOCK/assets/112856687/0a4684d7-79e9-407b-8587-844e1689fd8a">
 
-<img width="761" alt="Scherm­afbeelding 2023-11-17 om 10 50 39" src="https://github.com/anoukbruinn/INK-COMPONENT-BLOCK/assets/112856687/5b0c323a-a108-47e8-9e0a-daccdf49f4c2">
-
-Hieronder is in een breakdownschets te zien wat de css is. 
